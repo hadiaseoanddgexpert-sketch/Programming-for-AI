@@ -2,7 +2,7 @@
 
 ## CS3703 – Artificial Intelligence | Assignment 3
 
-**Student Name:** Arooj Fatima  
+**Student Name:** HADIA SHAHID 
 **University:** Riphah International University, Sahiwal Campus  
 **Department:** Computing and Innovation  
 **Program:** BS Artificial Intelligence
